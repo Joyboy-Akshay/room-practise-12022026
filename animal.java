@@ -28,9 +28,8 @@ class human extends animal{
         this(5);
 
     }
-    public human(String no){
-        super(5);
-    }
+    
+    
 
     
 }
